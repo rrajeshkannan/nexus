@@ -1,0 +1,34 @@
++----------------------------------------------------------------------------------------+
+|                                  THE COMPLIANCE APPARATUS                              |
+|                                                                                        |
+|  [ Developer Workspace ] ----(Plaintext Code-as-Config Upload)----> [ UI Admin App ]   |
+|                                                                         |              |
+|                                                     (Maker-Checker / Git Ledger Audit) |
+|                                                                         v              |
+|                                                            [ Central Compiler Node ]   |
++-------------------------------------------------------------------------+--------------+
+                                                                          |
+                                                        (Emits Bytecode Array / Assemblies)
+                                                                          v
++-------------------------------------------------------------------------+--------------+
+|                                THE SERVERLESS RUNTIME MESH                             |
+|                                                                                        |
+|                                                             [ Stateless Micro Pods ]   |
+|                                                                         |              |
+|                                                         (ConcurrentHashMap Registry)   |
+|                                                                         v              |
+|  [ Kafka Event Stream ] ----(Inbound Trade Ingestion)----> [ Hot-Swapped Rule Cache ]  |
++-------------------------------------------------------------------------+--------------+
+                                                                          |
+                                                   (Asynchronous Tool Callback Invocation)
+                                                                          v
++-------------------------------------------------------------------------+--------------+
+|                                THE DATA RETRIEVAL LAYER                                |
+|                                                                                        |
+|                                                             [ MCP Client Transport ]   |
+|                                                                         |              |
+|                                                       (JSON RPC Connection Over Bus)   |
+|                                                                         v              |
+|        +-------------------------+-------------------------+-------------------------+ |
+|        | [ Client Master Server] | [ Product Master Server]| [ Volatility Server Mesh] |
++--------+-------------------------+-------------------------+-------------------------+--+
